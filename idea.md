@@ -1,0 +1,6 @@
+Problem: Solo service-based small businesses (cleaners, bookkeepers, handypeople, freelance writers) need simple printable financial paperwork but have no beginner-friendly, account-free option. Example: a freelance house cleaner finishes a job and needs to give the client a professional invoice and track the expense, but doesn't want to sign up for or pay QuickBooks/FreshBooks, and generic Word templates aren't print-ready or fillable.
+Who: Solo service-based small business owners who want paper or PDF-fillable forms with no account, no subscription, and no software to install.
+Today: They cope with handwritten notebooks, bloated SaaS that requires an account and monthly fee, or static PDF/Word templates that cannot be filled in the browser and aren't branded for beginners.
+Alternatives: QuickBooks (paid, account-required, overly complex for a one-person service business) and Invoice Ninja / generic free invoice PDFs (static non-fillable sheets, require web accounts, no beginner guidance).
+Why this wins: A small MIT-licensed kit of printable, fillable HTML forms plus Markdown sources that works offline, needs no account, is beginner-friendly in plain English, and credits Asdale Dynamics, LLC.
+VERDICT: BUILD
